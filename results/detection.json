@@ -1,0 +1,216 @@
+{
+  "window_size": 400,
+  "reps": 10,
+  "pre_requests": 2400,
+  "post_requests": 6400,
+  "configs": [
+    {
+      "detector": "psi",
+      "threshold": 0.1,
+      "by_severity": [
+        {
+          "severity": 0.0,
+          "detection_rate": 0.0,
+          "median_latency_requests": null,
+          "p90_latency_requests": null,
+          "n_detected": 0
+        },
+        {
+          "severity": 0.25,
+          "detection_rate": 1.0,
+          "median_latency_requests": 400.0,
+          "p90_latency_requests": 800.0,
+          "n_detected": 10
+        },
+        {
+          "severity": 0.5,
+          "detection_rate": 1.0,
+          "median_latency_requests": 400.0,
+          "p90_latency_requests": 400.0,
+          "n_detected": 10
+        },
+        {
+          "severity": 1.0,
+          "detection_rate": 1.0,
+          "median_latency_requests": 400.0,
+          "p90_latency_requests": 400.0,
+          "n_detected": 10
+        }
+      ]
+    },
+    {
+      "detector": "psi",
+      "threshold": 0.2,
+      "by_severity": [
+        {
+          "severity": 0.0,
+          "detection_rate": 0.0,
+          "median_latency_requests": null,
+          "p90_latency_requests": null,
+          "n_detected": 0
+        },
+        {
+          "severity": 0.25,
+          "detection_rate": 0.2,
+          "median_latency_requests": 4200.0,
+          "p90_latency_requests": 5320.0,
+          "n_detected": 2
+        },
+        {
+          "severity": 0.5,
+          "detection_rate": 1.0,
+          "median_latency_requests": 400.0,
+          "p90_latency_requests": 400.0,
+          "n_detected": 10
+        },
+        {
+          "severity": 1.0,
+          "detection_rate": 1.0,
+          "median_latency_requests": 400.0,
+          "p90_latency_requests": 400.0,
+          "n_detected": 10
+        }
+      ]
+    },
+    {
+      "detector": "psi",
+      "threshold": 0.25,
+      "by_severity": [
+        {
+          "severity": 0.0,
+          "detection_rate": 0.0,
+          "median_latency_requests": null,
+          "p90_latency_requests": null,
+          "n_detected": 0
+        },
+        {
+          "severity": 0.25,
+          "detection_rate": 0.0,
+          "median_latency_requests": null,
+          "p90_latency_requests": null,
+          "n_detected": 0
+        },
+        {
+          "severity": 0.5,
+          "detection_rate": 1.0,
+          "median_latency_requests": 400.0,
+          "p90_latency_requests": 400.0,
+          "n_detected": 10
+        },
+        {
+          "severity": 1.0,
+          "detection_rate": 1.0,
+          "median_latency_requests": 400.0,
+          "p90_latency_requests": 400.0,
+          "n_detected": 10
+        }
+      ]
+    },
+    {
+      "detector": "ks",
+      "threshold": 0.1,
+      "by_severity": [
+        {
+          "severity": 0.0,
+          "detection_rate": 0.0,
+          "median_latency_requests": null,
+          "p90_latency_requests": null,
+          "n_detected": 0
+        },
+        {
+          "severity": 0.25,
+          "detection_rate": 1.0,
+          "median_latency_requests": 400.0,
+          "p90_latency_requests": 400.0,
+          "n_detected": 10
+        },
+        {
+          "severity": 0.5,
+          "detection_rate": 1.0,
+          "median_latency_requests": 400.0,
+          "p90_latency_requests": 400.0,
+          "n_detected": 10
+        },
+        {
+          "severity": 1.0,
+          "detection_rate": 1.0,
+          "median_latency_requests": 400.0,
+          "p90_latency_requests": 400.0,
+          "n_detected": 10
+        }
+      ]
+    },
+    {
+      "detector": "mean",
+      "threshold": 4.0,
+      "by_severity": [
+        {
+          "severity": 0.0,
+          "detection_rate": 0.0,
+          "median_latency_requests": null,
+          "p90_latency_requests": null,
+          "n_detected": 0
+        },
+        {
+          "severity": 0.25,
+          "detection_rate": 1.0,
+          "median_latency_requests": 400.0,
+          "p90_latency_requests": 839.9999999999999,
+          "n_detected": 10
+        },
+        {
+          "severity": 0.5,
+          "detection_rate": 1.0,
+          "median_latency_requests": 400.0,
+          "p90_latency_requests": 400.0,
+          "n_detected": 10
+        },
+        {
+          "severity": 1.0,
+          "detection_rate": 1.0,
+          "median_latency_requests": 400.0,
+          "p90_latency_requests": 400.0,
+          "n_detected": 10
+        }
+      ]
+    }
+  ],
+  "false_alarms": [
+    {
+      "detector": "psi",
+      "threshold": 0.1,
+      "alarms_per_1000_requests": 0.011363636363636364,
+      "runs_with_any_alarm": 1,
+      "reps": 10
+    },
+    {
+      "detector": "psi",
+      "threshold": 0.2,
+      "alarms_per_1000_requests": 0.0,
+      "runs_with_any_alarm": 0,
+      "reps": 10
+    },
+    {
+      "detector": "psi",
+      "threshold": 0.25,
+      "alarms_per_1000_requests": 0.0,
+      "runs_with_any_alarm": 0,
+      "reps": 10
+    },
+    {
+      "detector": "ks",
+      "threshold": 0.1,
+      "alarms_per_1000_requests": 0.011363636363636364,
+      "runs_with_any_alarm": 1,
+      "reps": 10
+    },
+    {
+      "detector": "mean",
+      "threshold": 4.0,
+      "alarms_per_1000_requests": 0.07954545454545454,
+      "runs_with_any_alarm": 6,
+      "reps": 10
+    }
+  ],
+  "elapsed_seconds": 370.2
+}

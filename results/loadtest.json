@@ -1,0 +1,30 @@
+[
+  {
+    "label": "monitoring_on",
+    "threads": 8,
+    "total_requests": 1600,
+    "ok_requests": 1600,
+    "errors": 0,
+    "wall_seconds": 44.91,
+    "throughput_rps": 35.6,
+    "latency_ms_mean": 222.73,
+    "latency_ms_p50": 210.98,
+    "latency_ms_p95": 317.56,
+    "latency_ms_p99": 664.4,
+    "latency_ms_max": 799.62
+  },
+  {
+    "label": "monitoring_off",
+    "threads": 8,
+    "total_requests": 1600,
+    "ok_requests": 1600,
+    "errors": 0,
+    "wall_seconds": 42.2,
+    "throughput_rps": 37.9,
+    "latency_ms_mean": 209.85,
+    "latency_ms_p50": 208.6,
+    "latency_ms_p95": 300.05,
+    "latency_ms_p99": 349.18,
+    "latency_ms_max": 409.91
+  }
+]
